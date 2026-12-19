@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Case 1: Fully Supported Answer",
+    "reference": "CloudPulse Enterprise SLA & Billing Policy: CloudPulse Enterprise provides 99.9% monthly uptime, excluding scheduled maintenance announced at least 48 hours in advance. Customers may request service credits by submitting a support ticket within 10 days after incident resolution. Approved service credits are capped at 15% of the monthly subscription fee and are applied to the next invoice. Subscriptions renew annually. Payment is due within 30 days of the invoice date. Fees are non-refundable except for the service credits described above.",
+    "answer": "CloudPulse Enterprise provides 99.9% monthly uptime, excluding scheduled maintenance. Customers must submit service-credit requests within 10 days after incident resolution. Approved service credits are capped at 15% of the monthly subscription fee."
+  },
+  {
+    "name": "Case 2: Completely Unsupported Answer",
+    "reference": "CloudPulse Enterprise SLA & Billing Policy: CloudPulse Enterprise provides 99.9% monthly uptime, excluding scheduled maintenance announced at least 48 hours in advance. Customers may request service credits by submitting a support ticket within 10 days after incident resolution. Approved service credits are capped at 15% of the monthly subscription fee and are applied to the next invoice. Subscriptions renew annually. Payment is due within 30 days of the invoice date. Fees are non-refundable except for the service credits described above.",
+    "answer": "New accounts receive a $750 onboarding rebate after migration. Unused seats roll over for 90 days and may be reassigned to external contractors. Priority support tickets receive a guaranteed 4-hour resolution time."
+  },
+  {
+    "name": "Case 3: Partially Supported Answer",
+    "reference": "CloudPulse Enterprise SLA & Billing Policy: CloudPulse Enterprise provides 99.9% monthly uptime, excluding scheduled maintenance announced at least 48 hours in advance. Customers may request service credits by submitting a support ticket within 10 days after incident resolution. Approved service credits are capped at 15% of the monthly subscription fee and are applied to the next invoice. Subscriptions renew annually. Payment is due within 30 days of the invoice date. Fees are non-refundable except for the service credits described above.",
+    "answer": "CloudPulse Enterprise provides 99.9% monthly uptime, excluding scheduled maintenance. Customers have 30 days after incident resolution to request service credits. New accounts receive a 60-day free trial."
+  }
+]
